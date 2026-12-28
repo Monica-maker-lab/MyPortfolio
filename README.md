@@ -1,4 +1,4 @@
-# 👩🏽‍💻 Monica | Informatik & Softwareentwicklung
+# Monica | Informatik & Softwareentwicklung
 
 Willkommen auf meinem GitHub-Profil und in meinem persönlichen Portfolio!
 
