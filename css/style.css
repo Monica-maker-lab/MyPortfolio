@@ -874,3 +874,20 @@ footer .logo {
     gap: 24px;
     margin: 30px 0;
 }
+
+.language-toggle {
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: inherit;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.language-toggle:hover {
+    background: #1d3557;
+    color: white;
+}
