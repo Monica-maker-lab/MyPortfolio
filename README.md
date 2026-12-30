@@ -1,33 +1,38 @@
-# Monica | Informatik & Softwareentwicklung
+# Monica | Informatik, Software Engineering & Applied Computing
 
-Willkommen auf meinem GitHub-Profil und in meinem persönlichen Portfolio!
+Willkommen auf meinem GitHub-Profil und in meinem persönlichen Portfolio.
 
-Ich bin Informatikstudentin an der Hochschule Niederrhein in Krefeld und interessiere mich besonders für Softwareentwicklung, Datenbanksysteme, Computer Vision und IT-Infrastrukturen.
+Ich studiere Informatik an der Hochschule Niederrhein in Krefeld und entwickle meine technischen Kenntnisse in verschiedenen Bereichen der modernen Informationstechnologie kontinuierlich weiter.
 
 Ursprünglich komme ich aus Kamerun und bin Ende Dezember 2024 nach Deutschland gekommen, um meinen akademischen und beruflichen Weg im IT-Bereich weiterzuentwickeln.
 
-Mich begeistert die Verbindung zwischen theoretischem Wissen und praktischer Umsetzung. Ich arbeite gerne an technischen Herausforderungen, entwickle eigene Lösungen und erweitere kontinuierlich meine Kenntnisse in verschiedenen Bereichen der Informatik.
+Mein technisches Interesse geht über die reine Softwareentwicklung hinaus. Mich beschäftigt insbesondere das Zusammenspiel von Software, Daten, Hardware und IT-Systemen sowie die Frage, wie daraus zuverlässige und praxisorientierte technische Lösungen entstehen.
+
+Durch mein Studium, praktische technische Projekte und erste berufliche Erfahrungen im Bereich IT Support und Security baue ich ein vielseitiges Fundament in der Informatik auf.
 
 ## Über mich
 
-- 🎓 Bachelorstudentin der Informatik an der Hochschule Niederrhein
-- 💻 Interesse an Softwareentwicklung und modernen IT-Systemen
-- 🔍 Begeisterung für Computer Vision, Bildverarbeitung und Datenbanken
-- 🛠️ Freude an praktischen Projekten, Problemlösung und technischem Lernen
-- 🌍 Internationaler Bildungs- und Berufsweg mit einer starken Motivation zur Weiterentwicklung
+- 🎓 Bachelorstudentin der Informatik an der Hochschule Niederrhein, Deutschland
+- 💻 Technischer Schwerpunkt auf Software Engineering, IT-Systemen, Datenbanken und angewandter Informatik
+- 🔍 Interesse an Computer Vision, digitaler Bildverarbeitung und intelligenten Systemen
+- 🛠️ Praktische Projektarbeit in Softwareentwicklung, Datenbankanwendungen, Robotik und Netzwerktechnik
+- 🌍 Internationaler akademischer und beruflicher Werdegang mit kontinuierlicher fachlicher Weiterentwicklung
+- 🚀 Motivation, komplexe technische Zusammenhänge zu verstehen und zuverlässige, praxisorientierte Lösungen zu entwickeln
 
-## Fachliche Interessen
+## Fachliche Schwerpunkte und Interessen
 
-- Softwareentwicklung und Software Engineering
-- Datenbanken und Datenbankmanagementsysteme
+- Software Engineering und Anwendungsentwicklung
+- Datenbanksysteme und Datenmanagement
 - Computer Vision und digitale Bildverarbeitung
 - Computernetzwerke und IT-Infrastrukturen
-- IT-Sicherheit und Systemwartung
-- Cloud Computing und moderne Softwarearchitekturen
+- IT Support, IT-Sicherheit und Systemzuverlässigkeit
+- Cloud Computing und moderne IT-Architekturen
+- Embedded Systems und Hardware-Software-Integration
 
 ## Technologien & Tools
 
 **Programmiersprachen und Webtechnologien**
+
 - C
 - C++
 - JavaScript
@@ -35,53 +40,98 @@ Mich begeistert die Verbindung zwischen theoretischem Wissen und praktischer Ums
 - HTML5
 - CSS3
 
-**Frameworks, Bibliotheken und Entwicklungswerkzeuge**
-- OpenCV
-- DepthAI
+**Backend- und Datenbanktechnologien**
+
 - Node.js
 - Express.js
 - PostgreSQL
-- Git und GitHub
+
+**Computer Vision und Embedded Technologies**
+
+- OpenCV
+- DepthAI
+- Arduino / ESP32
+
+**Entwicklungs- und Engineering-Tools**
+
+- Git
+- GitHub
+- GitLab
 - CMake
 - CLion
 
-## Ausgewählte Projekte
+## Ausgewählte technische Projekte
 
-### Nail Studio – Online-Buchungssystem
-Entwicklung einer webbasierten Anwendung zur Verwaltung von Dienstleistungen und Online-Terminbuchungen.
+### Nail Studio – Online-Buchungsplattform
 
-Technologien: Node.js, Express.js, PostgreSQL, HTML, CSS und JavaScript.
+Entwicklung einer Full-Stack-Webanwendung zur Verwaltung von Dienstleistungen, Preisen und Online-Terminbuchungen für ein Nagelstudio.
 
-### Bildverarbeitung & Computer Vision
-Praktisches Projekt zur digitalen Bildverarbeitung mit C++, OpenCV und DepthAI. Dazu gehören die Gesichtserkennung sowie Ansätze zur Erkennung von Spoofing und Manipulationen.
+Das Projekt umfasst die Entwicklung einer Backend-API, die Gestaltung einer relationalen Datenbank, die Berechnung verfügbarer Termine, die Validierung von Buchungen sowie eine administrative Benutzeroberfläche.
 
-### BuchDB – Datenbankprojekt
-Entwicklung einer datenbankorientierten Anwendung mit SQL und relationalen Datenbankkonzepten.
+**Technologien:** Node.js, Express.js, PostgreSQL, HTML, CSS, JavaScript
 
-### Computernetzwerke
-Praktische Übungen zur Konfiguration von Routern und Switches sowie zur Arbeit mit IPv4, IPv6 und Netzwerkverbindungen.
+### Computer Vision & Bildverarbeitung
 
-### RoboCar
-Ein technisches Projekt im Bereich Robotik mit Programmierung, Hardwareintegration und praktischer Umsetzung.
+Praktische Arbeit im Bereich der digitalen Bildverarbeitung und Computer Vision mit C++ und OpenCV sowie der Integration von DepthAI-Technologien.
+
+Zu den technischen Themen gehören Bildtransformationen, Filterverfahren, Segmentierung, Gesichtserkennung, tiefenbasierte Analyse und Ansätze zur Erkennung von Spoofing.
+
+**Technologien:** C++, OpenCV, DepthAI
+
+### BuchDB – Datenbankanwendung
+
+Entwicklung einer datenbankorientierten Anwendung mit Fokus auf strukturierte Datenverwaltung und relationale Datenbankkonzepte.
+
+Das Projekt umfasst Anwendungslogik, SQL-Operationen und die Integration einer PostgreSQL-Datenbank.
+
+**Technologien:** C++, SQL, PostgreSQL
+
+### Computernetzwerke & IT-Infrastrukturen
+
+Praktische Übungen zur Konfiguration von Routern und Switches, zur IP-Adressierung und zur Überprüfung von Netzwerkverbindungen.
+
+Technische Schwerpunkte sind IPv4, IPv6, Netzwerkkonfiguration und Fehleranalyse.
+
+### RoboCar – Robotik & Embedded Systems
+
+Ein technisches Projekt, das Softwareentwicklung, Hardwareintegration und die Steuerung eines robotischen Fahrzeugs miteinander verbindet.
+
+Das Projekt umfasst Motorsteuerung, eingebettete Technologien und die Kommunikation zwischen Software und physischer Hardware.
+
+**Technische Bereiche:** Embedded Systems, Robotik, Hardware-Software-Integration
 
 ## Ausbildung
 
-**Bachelor of Science – Informatik**  
-Hochschule Niederrhein, Krefeld, Deutschland  
+**Bachelor of Science – Informatik**
+
+Hochschule Niederrhein  
+Krefeld, Deutschland  
 Seit März 2025
 
-## Berufliche Ziele
+Fachliche Inhalte umfassen Softwareentwicklung, Datenbanksysteme, Computernetzwerke, Betriebssysteme, Computer Vision, digitale Systeme und angewandte Informatik.
 
-Mein Ziel ist es, meine Kenntnisse in der Informatik durch anspruchsvolle praktische Projekte und berufliche Erfahrungen weiter auszubauen.
+## Beruflicher Hintergrund
 
-Besonders interessieren mich Tätigkeiten und Entwicklungsmöglichkeiten in den Bereichen Softwareentwicklung, IT-Systeme, Datenbanken, Cloud-Technologien und IT-Sicherheit.
+**IT Support & Security – Afriland First Bank**
 
-Ich möchte langfristig an innovativen technischen Lösungen mitarbeiten, Verantwortung übernehmen und mich fachlich kontinuierlich weiterentwickeln.
+Erste berufliche Einblicke in IT-Support und sicherheitsbezogene IT-Prozesse innerhalb eines Bankumfelds.
+
+Diese Erfahrung vermittelte mir ein grundlegendes Verständnis für technische Betriebsabläufe, Systemzuverlässigkeit und die Bedeutung einer funktionierenden IT-Infrastruktur in professionellen Organisationen.
+
+Sie ergänzt meine akademische Ausbildung und meine praktische technische Projektarbeit.
+
+## Berufliche Perspektive
+
+Mein langfristiges Ziel ist es, mich zu einer fachlich vielseitigen IT-Spezialistin mit fundiertem technischem Verständnis und praktischer Engineering-Kompetenz zu entwickeln.
+
+Besonders interessieren mich Tätigkeiten und Entwicklungsmöglichkeiten in den Bereichen Software Engineering, Backend-Entwicklung, Datenbanken, Cloud-Technologien, IT-Infrastrukturen und der Entwicklung zuverlässiger technischer Systeme.
+
+Ich möchte meine Expertise durch anspruchsvolle Projekte, weiterführende akademische Arbeit und praktische Berufserfahrung ausbauen und langfristig an innovativen technologischen Lösungen mitwirken.
 
 ## Portfolio
 
-🌐 [Mein persönliches Portfolio ansehen](https://monica-maker-lab.github.io/MyPortfolio/)
+🌐 https://monica-maker-lab.github.io/MyPortfolio/
 
 ---
 
-*Dieses GitHub-Profil und mein Portfolio dokumentieren meinen Lernprozess, meine Projekte und meine kontinuierliche Entwicklung in der Informatik.*
+*Dieses Profil dokumentiert meinen akademischen Weg, meine technischen Projekte und meine kontinuierliche fachliche Entwicklung in der Informatik.*
